@@ -121,6 +121,9 @@ This release includes example datasets used by the current code configuration:
 | `CESNET4` | `CESNET4.csv` | `n_flows` | 5 |
 | `CESNET5` | `CESNET5.csv` | `n_flows` | 5 |
 
+The bundled CESNET files are derived from CESNET-TimeSeries24, which is distributed under CC BY 4.0. Please cite the original dataset when using these files:
+Koumar, J., Hynek, K., Čejka, T. et al. CESNET-TimeSeries24: Time Series Dataset for Network Traffic Anomaly Detection and Forecasting. Scientific Data 12, 338 (2025). https://doi.org/10.1038/s41597-025-04603-x
+
 ## Example Commands
 
 Weather forecasting:
@@ -180,4 +183,4 @@ NEST has been accepted by IJCAI-ECAI 2026. Before the official proceedings entry
 
 ## License
 
-This code release is licensed under the MIT License.
+The NEST code is licensed under the MIT License. Bundled third-party datasets retain their original licenses.
